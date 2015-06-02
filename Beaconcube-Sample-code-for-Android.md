@@ -8,6 +8,10 @@ This is the Sample code for Scanning BeaconCube ( both v1 and v2 ) on Android De
 
 > Installation
 
+>**Android Studio**
+
+>**Eclipse**
+
 #
 
 > Description
